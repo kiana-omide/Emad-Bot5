@@ -1,0 +1,14 @@
+[project]
+name = "emad-viva-storebot"
+version = "1.0.0"
+description = "Production-ready Telegram Stars VPN Subscription Store integrated with EMAD PasarGuard Panel"
+readme = "README-FA.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]
